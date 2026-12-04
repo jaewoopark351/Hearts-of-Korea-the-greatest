@@ -6,6 +6,20 @@ This file applies to the repository root and all descendant directories unless a
 
 This repository is the authorized successor, restoration, and intentionally Korea-focused expansion project for **하츠 오브 코리아 / Hearts of Korea**.
 
+### Current active scope (2026-12-04)
+
+[2026-12-04]_kpopmodder: 현재 작업을 기존 국뽕 효과를 유지하는 가벼운 애드온 정리와 양 기반판 최소 호환 대응으로 한정.
+
+- The active working tree is `C:\hoi\Hearts-of-Korea-the-greatest`. Maintain its lightweight addon role and existing buffs.
+- Support two separate configurations: standard HOK plus this addon, and RT56 plus the HOK RT56 compatibility edition plus this addon, with each configuration's required dependencies. Do not assume both HOK base editions are enabled together.
+- Treat both `C:\hoi\hearts_of_korea` and `C:\hoi\hearts_of_korea_Road_to_56` as read-only references.
+- Limit refactoring and folder organisation to existing project content where it improves maintenance. Preserve IDs, values, conditions, scope, execution order, save flags, and the engine's required paths and loading behavior.
+- Make only demonstrated compatibility adjustments needed by the two base editions. Keep those adjustments distinct from behavior-preserving refactoring and inherited rebalance effects.
+- Reuse base content through the selected base edition. Do not add unrelated features, presets, IDs, files, tools, source-fragment systems, or assembly pipelines merely to mirror the bases' larger refactors.
+- Full-source import, standalone-successor construction, new strongest-mode content, and publication remain separate tasks requiring explicit requests. Their existing plans are not prerequisites for addon maintenance.
+- The initial 2026-12-04 request authorized documentation only. A later explicit request authorized implementing the five-step addon plan and checking the two configurations. Limit runtime edits and validation to that scope; preserve and restore unrelated user configuration and saves. This does not authorize commits, pushes, publication, or upload-identity changes.
+- Use [the current update plan](docs/UPSTREAM_UPDATE_PLAN.md) for evidence and remaining uncertainty. Earlier dated implementation and validation records apply only to their recorded source states.
+
 Project facts:
 
 - Original Steam Workshop item: `2898629778`

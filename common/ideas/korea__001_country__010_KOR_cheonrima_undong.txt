@@ -1,0 +1,24 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_cheonrima_undong = {
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			picture = kor_saemaeul_undong_commie
+			
+			modifier = {
+				production_speed_industrial_complex_factor = 0.1
+				production_speed_arms_factory_factor = 0.1
+				production_factory_efficiency_gain_factor = 0.2
+			}
+		}
+	}
+}

@@ -1,7 +1,7 @@
 version="1.0.0"
 replace_path="common/characters/KOR.txt"
 replace_path="common/ideas/korea.txt"
-replace_path="history/countries/KOR - Korea.txt"
+# [2026-12-04]_kpopmodder: [RESTORATION] Inherit the selected base's Korea history; the existing startup on_action schedules the addon bonus.
 tags={
 	"Alternative History"
 	"Map"

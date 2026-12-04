@@ -1,0 +1,18 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_horse_from_gaema_pleatu = {
+			picture = ETH_national_studs
+			
+			allowed = {
+				original_tag = KOR
+			}
+			removal_cost = -1
+			
+			modifier = {
+				winter_attrition_factor = -0.1
+				supply_node_range = 0.1
+			}
+		}
+	}
+}

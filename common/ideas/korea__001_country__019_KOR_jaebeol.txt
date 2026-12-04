@@ -1,0 +1,15 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_jaebeol = {
+			picture = man_five_year_plan_industry
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				industrial_capacity_factory = 0.20
+			}
+		}
+	}
+}

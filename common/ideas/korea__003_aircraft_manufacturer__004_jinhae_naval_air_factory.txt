@@ -1,0 +1,18 @@
+ideas = {
+	aircraft_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		jinhae_naval_air_factory = {
+			picture = kor_jinhae_naval_air_factory
+						
+			allowed = {
+				original_tag = KOR		
+			}
+			
+			research_bonus = {
+				air_equipment = 0.15
+			}
+			
+			traits = { KOR_aircraft_3 }
+		}
+	}
+}

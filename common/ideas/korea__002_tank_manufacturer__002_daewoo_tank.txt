@@ -1,0 +1,18 @@
+ideas = {
+	tank_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		daewoo_tank = {
+			picture = kor_daewoo
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				armor = 0.15
+			}
+			
+			traits = { KOR_tank_3 }
+		}
+	}
+}

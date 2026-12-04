@@ -1,0 +1,20 @@
+ideas = {
+	industrial_concern = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		goldstar = {
+			
+			picture = kor_goldstar
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				industry = 0.15
+				
+			}
+			
+			traits = { KOR_industry_3 }
+		}
+	}
+}

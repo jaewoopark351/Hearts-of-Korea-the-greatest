@@ -1,0 +1,19 @@
+ideas = {
+	materiel_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		gukgun_jobyeongchang = {
+			
+			picture = kor_afab
+
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				infantry_weapons = 0.15
+			}
+			
+			traits = { KOR_manufacturer_3 }
+		}
+	}
+}

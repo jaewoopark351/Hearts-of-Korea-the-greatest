@@ -1,0 +1,18 @@
+ideas = {
+	naval_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		daehanjoseongongsa = {
+			picture = kor_daehanjoseongongsa
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { coastal_defence_naval_manufacturer }
+		}
+	}
+}

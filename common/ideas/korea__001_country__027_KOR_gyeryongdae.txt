@@ -1,0 +1,21 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_gyeryongdae = {
+			picture = kor_gyeryongdae
+			allowed = {
+				always = no
+			}
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			modifier = {
+				max_command_power = 30	
+				planning_speed = 0.1
+			}
+		}
+	}
+}

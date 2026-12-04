@@ -1,0 +1,6 @@
+ideas = {
+	materiel_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing designer category flag at the shared base path.
+		designer = yes
+	}
+}

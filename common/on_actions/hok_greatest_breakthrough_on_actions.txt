@@ -11,6 +11,9 @@ on_actions = {
 						}
 					}
 
+					# [2026-12-04]_kpopmodder: [RESTORATION] Schedule the existing day-one bonus here so each base keeps its own country history.
+					country_event = { id = HoK_Greatest.0 days = 1 }
+
 					add_breakthrough_points = {
 						specialization = all
 						value = 30

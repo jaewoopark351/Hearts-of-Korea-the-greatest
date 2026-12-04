@@ -1,0 +1,20 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_democratic_banned = {
+			picture = anti_soviet_pact
+			allowed = {
+				always = no
+			}
+
+			allowed_civil_war = {
+				has_government = communism
+			}
+
+			modifier = {
+				democratic_drift = -0.1
+				fascism_drift = -0.1
+			}
+		}
+	}
+}

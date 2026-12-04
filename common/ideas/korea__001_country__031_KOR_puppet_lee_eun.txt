@@ -1,0 +1,18 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_puppet_lee_eun = {
+			picture = kor_emperor_lee_eun
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			removal_cost = -1
+			
+			modifier = {
+				stability_factor = 0.10
+			}
+		}
+	}
+}

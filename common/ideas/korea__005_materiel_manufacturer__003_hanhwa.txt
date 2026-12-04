@@ -1,0 +1,19 @@
+ideas = {
+	materiel_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		hanhwa = {
+			
+			picture = kor_hanhwa
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				artillery = 0.15
+			}
+			
+			traits = { artillery_manufacturer }
+		}
+	}
+}

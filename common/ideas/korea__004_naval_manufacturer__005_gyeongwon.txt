@@ -1,0 +1,23 @@
+ideas = {
+	naval_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		gyeongwon = {
+			picture = kor_gms
+			
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			available = {
+				has_completed_focus = KOR_invitation_of_foreign_naval_designers
+			}
+			
+			research_bonus = {
+				naval_equipment = 0.15
+			}
+			
+			traits = { KOR_naval_3 }
+		}	
+	}
+}

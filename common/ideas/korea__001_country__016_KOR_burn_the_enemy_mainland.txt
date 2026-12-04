@@ -1,0 +1,29 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_burn_the_enemy_mainland = {
+			picture = combined_bomber_offensive
+			allowed = {
+				original_tag = KOR
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+			
+			equipment_bonus = {
+				medium_plane_airframe = {
+					air_bombing = 0.1
+					instant = yes
+				}
+				large_plane_airframe = {
+					air_bombing = 0.1
+					instant = yes
+				}
+			}
+		}
+	}
+}

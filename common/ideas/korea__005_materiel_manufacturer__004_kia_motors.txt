@@ -1,0 +1,19 @@
+ideas = {
+	materiel_manufacturer = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		kia_motors = {
+			
+			picture = kor_kia_motors
+			
+			allowed = {
+				original_tag = KOR
+			}
+			
+			research_bonus = {
+				motorized_equipment = 0.15
+			}
+			
+			traits = { KOR_manufacturer_3 }
+		}
+	}
+}

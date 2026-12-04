@@ -1,0 +1,26 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_vision_1950 = {
+			
+			allowed = {
+				original_tag = KOR
+				always = no
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			picture = kor_vision_1950
+			
+			modifier = {
+				# [2026-11-06]_kpopmodder: [IMPORT] 최신 원본의 비전 1950 조선소 생산 +30% 반영.
+				#20261020_kpopmodder: Increase Vision 1950 dockyard output from 20 to 30 percent as requested.
+				industrial_capacity_dockyard = 0.3
+			}
+		}
+	}
+}

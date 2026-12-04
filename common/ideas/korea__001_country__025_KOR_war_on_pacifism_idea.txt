@@ -1,0 +1,15 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_war_on_pacifism_idea = {
+			picture = FRA_scw_intervention_republicans_focus
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				war_support_weekly = 0.01
+			}
+		}
+	}
+}

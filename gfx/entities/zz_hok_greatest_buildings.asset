@@ -1,0 +1,36 @@
+# [2026-12-04]_kpopmodder: [RESTORATION] 기존 HoK 건물 5종에 바닐라 모델을 연결하고 조선소의 3개 모델을 재사용.
+
+entity = {
+	clone = "building_arms_factory"
+	name = "building_arms_factory_HoK"
+}
+
+entity = {
+	clone = "building_industrial_complex"
+	name = "building_industrial_complex_HoK"
+}
+
+entity = {
+	clone = "building_dockyard_1"
+	name = "building_dockyard_HoK_1"
+}
+
+entity = {
+	clone = "building_dockyard_2"
+	name = "building_dockyard_HoK_2"
+}
+
+entity = {
+	clone = "building_dockyard_3"
+	name = "building_dockyard_HoK_3"
+}
+
+entity = {
+	clone = "building_synthetic_refinery"
+	name = "building_synthetic_refinery_HoK"
+}
+
+entity = {
+	clone = "building_fuel_silo"
+	name = "building_fuel_silo_HoK"
+}

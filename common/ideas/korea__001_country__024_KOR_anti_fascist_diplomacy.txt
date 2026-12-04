@@ -1,0 +1,18 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_anti_fascist_diplomacy = {
+			picture = generic_deal_with_the_devil2
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				democratic_acceptance = 50
+				neutrality_acceptance = 50
+				fascism_acceptance = -100
+				opinion_gain_monthly = 5
+			}
+		}
+	}
+}

@@ -1,0 +1,18 @@
+ideas = {
+	country = {
+		# [2026-12-04]_kpopmodder: [RESTORATION] Preserve the existing addon definition at the shared base path.
+		KOR_spirit_of_goguryo = {
+			picture = kor_spirit_of_goguryo
+			allowed = {
+				always = no
+			}
+			
+			modifier = {
+				war_support_factor = 0.2
+				training_time_factor = -0.2
+				cavalry_attack_factor = 0.2
+				cavalry_defence_factor = 0.2
+			}
+		}
+	}
+}
